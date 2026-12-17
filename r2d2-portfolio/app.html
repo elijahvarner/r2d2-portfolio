@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R2-D2's Holocron Challenge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="app-page">
+
+    <header class="app-header">
+        <a href="index.html">R2-D2 Technical Solutions</a>
+        <a href="scratch.html">Technical Archive</a>
+    </header>
+
+    <main class="quiz-container">
+
+        <section class="quiz-heading">
+    <img
+        src="images/R2D2neutral.jpg"
+        alt="R2-D2 overseeing the Holocron Challenge"
+        class="r2-neutral">
+
+    <p class="scratch-eyebrow">GALACTIC ENTERTAINMENT DATABASE</p>
+            <h1>R2-D2'S HOLOCRON CHALLENGE</h1>
+            <p>Beep boop. You have three attempts to guess the correct Star Wars movie from quotes alone. May the Force be with you!</p>
+        </section>
+
+       
+<section class="quiz-panel">
+
+    <div class="quiz-status">
+        <span id="attempt-counter">ATTEMPT 1 OF 3</span>
+        <span id="game-status">AWAITING PLAYER</span>
+    </div>
+
+    <div class="droid-message">
+        <p id="r2-message">
+            BEEP BOOP. Welcome, player. Identify the Star Wars film
+            associated with the following dialogue.
+        </p>
+        <img id="feedback-image" class="r2-reaction" src="" alt="" hidden>
+    </div>
+
+    <div class="quote-area">
+        <p class="scratch-eyebrow">CLASSIFIED TEST CLUE</p>
+        <h2 id="quote-display">Your first quote will appear here.</h2>
+    </div>
+
+    <form id="quiz-form">
+
+        <label for="movie-guess">IDENTIFY THE FILM</label>
+
+        <select id="movie-guess" required>
+            <option value="">Select your answer</option>
+            <option value="episode1">Episode I: The Phantom Menace</option>
+            <option value="episode2">Episode II: Attack of the Clones</option>
+            <option value="episode3">Episode III: Revenge of the Sith</option>
+            <option value="episode4">Episode IV: A New Hope</option>
+            <option value="episode5">Episode V: The Empire Strikes Back</option>
+            <option value="episode6">Episode VI: Return of the Jedi</option>
+            <option value="episode7">Episode VII: The Force Awakens</option>
+            <option value="episode8">Episode VIII: The Last Jedi</option>
+            <option value="episode9">Episode IX: The Rise of Skywalker</option>
+            <option value="rogue-one">Rogue One: A Star Wars Story</option>
+            <option value="solo">Solo: A Star Wars Story</option>
+            <option value="mandalorian-grogu">The Mandalorian and Grogu</option>
+        </select>
+
+        <button type="submit" id="submit-guess">SUBMIT GUESS</button>
+
+    </form>
+
+    <div id="feedback" class="feedback-area" hidden>
+        <h2 id="feedback-title"></h2>
+        <p id="feedback-message"></p>
+    </div>
+
+    <button type="button" id="next-game" hidden>PLAY AGAIN</button>
+
+</section>
+
+
+        <footer class="quiz-footer">
+            <p>R2-D2 TECHNICAL SOLUTIONS</p>
+            <a href="index.html">Return to Professional Homepage</a>
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
